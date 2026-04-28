@@ -1,0 +1,14 @@
+{
+    "Maybelline": [
+      {"name": "Fit Me 120 Classic Ivory", "lab": [190, 135, 130]},
+      {"name": "Fit Me 220 Natural Beige", "lab": [160, 140, 140]},
+      {"name": "Fit Me 310 Sun Beige", "lab": [140, 145, 150]},
+      {"name": "Fit Me 332 Golden Caramel", "lab": [130, 150, 160]}
+    ],
+    "Lakme": [
+      {"name": "Lakme 9to5 Ivory Cream", "lab": [195, 130, 128]},
+      {"name": "Lakme 9to5 Beige Vanilla", "lab": [170, 135, 135]},
+      {"name": "Lakme 9to5 Honey Dew", "lab": [150, 140, 150]},
+      {"name": "Lakme 9to5 Almond Honey", "lab": [135, 145, 155]}
+    ]
+  }
