@@ -1,0 +1,53 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+llm_env/
+env/
+
+# ======================
+# Environment variables (IMPORTANT)
+# ======================
+.env
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# IDE / Editor
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# Large / unnecessary files
+# ======================
+
+# Images (optional — keep only if not needed in repo)
+# Uncomment if you don’t want to upload images
+# *.jpg
+# *.jpeg
+# *.png
+
+# Model / task files (optional if large)
+# *.task
+
+# ======================
+# Data files (optional)
+# ======================
+# If your JSON files are large or sensitive
+# *.json
